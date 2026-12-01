@@ -1,6 +1,6 @@
 sp_code,sp_code_lab,run_rank,notes
 BT,BT,1,
-DV,DV,2,BUT-VIC tests BT and DV without distinguishing them
+DV,DV,2,The bull trout assay (BUT1-VIC and BUT1-FAM) tests BT and DV without distinguishing them
 GR,GR,3,
 CH,CH,4,
 CO,CO,5,
